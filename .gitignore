@@ -1,0 +1,14 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Données patients (licence d’accès, non publiées)
+*.sql
+*.csv
+data/
+
+# Système
+.DS_Store
+Thumbs.db
