@@ -7,7 +7,7 @@
 Analyse statistique et modèles prédictifs sur une base clinique de soins intensifs au format **MIMIC-III**. On y cherche ce qui explique, et ce qui permet de prédire, le décès d'un patient et la durée de son séjour en unité de soins intensifs.
 
 > Projet du module SIE-C1-Data 1 à SCITI (Seme City Institute of Technology and Innovation), Bachelor en Digitalisation et Science des Données, année 2025-2026.
-> **Auteur :** Imdad ALARA
+> **Auteurs :** Souraka HAMIDA & Imdad ALARA
 
 📄 **[Lire le rapport complet (PDF, 20 pages)](rapport/Rapport_Mortalite_DDS_USI.pdf)**
 
